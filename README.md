@@ -8,7 +8,7 @@ I build production-ready web applications, backend systems, and AI-powered solut
 
 ### 👨‍💻 About Me
 
-I hold a **B.Sc. in Computer Science from Clausthal University of Technology** and I'm currently pursuing a **Master's degree at the University of Kassel**.
+I hold a **B.Sc. in Computer Science from Clausthal University of Technology**, where I'm currently pursuing my **Master's degree**.
 
 I have hands-on experience building and operating production full-stack systems: Spring Boot backends, Next.js frontends, PostgreSQL with Flyway, Stripe and RabbitMQ integrations, and Docker/CI-CD pipelines. My Bachelor's thesis focused on program synthesis: *"Beyond Accuracy: Measuring Intelligence in Programming by Example"*.
 
