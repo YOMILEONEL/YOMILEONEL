@@ -20,7 +20,7 @@ I am also interested in **Artificial Intelligence, Large Language Models, RAG sy
 
 ### 🔭 Featured Projects
 
-- **[TrainOdds](https://trainodds.de)**: live delay prediction for German ICE trains — LightGBM on 10M+ records, Python data pipeline (Polars, DuckDB), Spring Boot REST API, FastAPI prediction service, Next.js frontend, 100+ tests
+- **[TrainOdds](https://trainodds.de)**: live delay prediction for German ICE trains. LightGBM on 10M+ records, Python data pipeline (Polars, DuckDB), Spring Boot REST API, FastAPI prediction service, Next.js frontend, 100+ tests
 - **[Spacio](https://github.com/YOMILEONEL/room_booking_system)**: room booking platform with an AI assistant (function calling), Stripe payments and monitoring (Spring Boot, Next.js, PostgreSQL, Flyway)
 - **[BeyondPass](https://github.com/YOMILEONEL/BeyondPass)**: multi-agent code synthesis with structural feedback (Python, Docker, OpenAI API)
 - **[CVforYou](https://cvforyou.vercel.app)**: multilingual resume builder with AI job matching (Next.js, Supabase, OpenAI API)
