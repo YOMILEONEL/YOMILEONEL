@@ -12,28 +12,28 @@ I hold a **B.Sc. in Computer Science from Clausthal University of Technology**, 
 
 I have hands-on experience building and operating production full-stack systems: Spring Boot backends, Next.js frontends, PostgreSQL with Flyway, Stripe and RabbitMQ integrations, and Docker/CI-CD pipelines. My Bachelor's thesis focused on program synthesis: *"Beyond Accuracy: Measuring Intelligence in Programming by Example"*.
 
-My main technologies include **Java, Spring Boot, Python, React, Angular, Next.js, and TypeScript**.
+My main technologies include **Java, Spring Boot, Python, React, Next.js, and TypeScript**.
 
 I am also interested in **Artificial Intelligence, Large Language Models, RAG systems, software architecture, and DevOps**.
 
-💼 Open to **Software Engineer / Full-Stack Developer** roles from **November 2026**.
+💼 Open to **Software Engineer / Full-Stack Developer** roles.
 
 ### 🔭 Featured Projects
 
-- **[BeyondPass](https://github.com/YOMILEONEL/BeyondPass)**: multi-agent code synthesis with structural feedback (Python, Docker, Anthropic API)
-- **[Spacio](https://github.com/YOMILEONEL/room_booking_system)**: room booking platform with an AI assistant, Stripe payments and monitoring (Spring Boot, Next.js, PostgreSQL, Flyway)
+- **[TrainOdds](https://trainodds.de)**: live delay prediction for German ICE trains — LightGBM on 10M+ records, Python data pipeline (Polars, DuckDB), Spring Boot REST API, FastAPI prediction service, Next.js frontend, 100+ tests
+- **[Spacio](https://github.com/YOMILEONEL/room_booking_system)**: room booking platform with an AI assistant (function calling), Stripe payments and monitoring (Spring Boot, Next.js, PostgreSQL, Flyway)
+- **[BeyondPass](https://github.com/YOMILEONEL/BeyondPass)**: multi-agent code synthesis with structural feedback (Python, Docker, OpenAI API)
 - **[CVforYou](https://cvforyou.vercel.app)**: multilingual resume builder with AI job matching (Next.js, Supabase, OpenAI API)
-- **[FriendTasks](https://friendtasks.vercel.app)**: collaborative todo app for friend groups with real-time updates (Next.js, Supabase)
 
 ### 🚀 What I Work With
 
 Frontend: React, Angular, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Vite
 
-Backend: Java, Spring Boot, Spring Security, Python, Flask, REST APIs, WebSocket, WebRTC
+Backend: Java, Spring Boot, Spring Security, Python, FastAPI, Flask, REST APIs, WebSocket, WebRTC
 
 Databases: PostgreSQL, MySQL, MariaDB, Supabase, Flyway
 
-Integrations & Messaging: Stripe, RabbitMQ, OpenAI API
+Integrations & Messaging: Stripe, RabbitMQ, OpenAI API, n8n
 
 DevOps: Docker, GitHub Actions, Git, GitHub, GitLab, Linux, Nginx
 
@@ -41,7 +41,7 @@ Development Tools: Maven, Gradle, Postman, Swagger, OpenAPI
 
 Monitoring: Prometheus, Grafana, Loki
 
-AI: LLMs, RAG, LangGraph, ChromaDB, OCR, Prompt Engineering
+AI & Data: LLMs, LightGBM, Polars, DuckDB, RAG, LangGraph, ChromaDB, Prompt Engineering
 
 Design and Modeling: Figma, UML
 
